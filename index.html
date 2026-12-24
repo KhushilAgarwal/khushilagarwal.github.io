@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Khushil Agarwal | Backend Software Engineer</title>
+<meta name="description" content="Khushil Agarwal is a backend software engineer in India working with Java, Spring Boot, PostgreSQL and AWS. See the systems behind the work: faster queries, alerting, IoT data and automation.">
+<meta name="theme-color" content="#e8e4de">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khushil Agarwal | Backend Software Engineer">
+<meta property="og:description" content="Java, Spring Boot, PostgreSQL and AWS. Open a door to see how each system works.">
+<meta property="og:image" content="https://khushilagarwal.github.io/assets/og.jpg">
+<meta property="og:url" content="https://khushilagarwal.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://khushilagarwal.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/khushil-bw.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  try{var t=localStorage.getItem('ka-look');if(t)document.documentElement.dataset.theme=t}catch(e){}
+  document.documentElement.classList.add('js');
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Khushil Agarwal","jobTitle":"Backend Software Engineer","url":"https://khushilagarwal.github.io/","worksFor":{"@type":"Organization","name":"CoreValue Technologies"},"alumniOf":"Galgotias University","sameAs":["https://www.linkedin.com/in/khushilagarwal","https://github.com/KhushilAgarwal"],"knowsAbout":["Java","Spring Boot","PostgreSQL","AWS","Microservices"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-top"><span><b>Khushil Agarwal</b> · Portfolio</span><span>Java · Spring Boot · PostgreSQL · AWS</span></div>
+  <div class="loader-bottom">
+    <div><p class="mono" id="loaderMsg">Warming up the connection pool</p><p class="loader-num" id="loaderNum">000</p></div>
+    <i class="loader-line"><b id="loaderBar"></b></i>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu"><i></i><i></i><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Main"></nav>
+    <p class="clock"><span>Local time</span> <b id="time">--:--</b> <i>•</i> <span id="date"></span></p>
+  </div>
+</header>
+
+<button class="rope" id="rope" aria-label="Pull the cord to switch between dark and light">
+  <span class="cord"></span><span class="knob"></span>
+</button>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker"><i></i>Software engineer at CoreValue Technologies</p>
+        <h1><span class="sr">Khushil Agarwal, backend engineer, Java developer and performance tuner.</span>
+          <span aria-hidden="true">Hi, I'm Khushil.<br><em>I am a</em></span></h1>
+        <div class="flip" id="flip" aria-hidden="true">
+          <div class="flip-shadow"></div><div class="flip-stack"></div>
+          <div class="flip-page" id="flipPage"><b></b><small></small></div>
+          <div class="flip-rings"></div>
+        </div>
+        <div class="btns">
+          <a class="btn solid" href="#contact">Let's talk <span class="arr"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <a class="btn ghost" href="#work">See my work</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="halo"></div>
+        <img src="assets/khushil-bw.webp" data-color="assets/khushil-color.webp" width="1120" height="1343" alt="Portrait of Khushil Agarwal, smiling, in clear-framed glasses and a black blazer" fetchpriority="high" draggable="false">
+        <canvas id="tint" aria-hidden="true"></canvas>
+        <button class="chip-btn" id="openCard">My ability card</button>
+      </div>
+    </div>
+    <div class="wrap strip"><span>Based in India</span><span>Java · Spring Boot · PostgreSQL · AWS</span><span>Scroll to explore <i class="down">↓</i></span></div>
+  </section>
+
+  <section class="doors" id="work" aria-labelledby="doorsTitle">
+    <div class="wall"></div>
+    <div class="wrap doors-in">
+      <h2 id="doorsTitle" class="words">Every door opens on real work</h2>
+      <div class="door-row" id="doorRow"></div>
+    </div>
+    <div class="skirting"></div>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="storyTitle">
+    <div class="story-glow a"></div><div class="story-glow b"></div>
+    <div class="wrap story-in">
+      <div class="story-left">
+        <svg class="dial" id="dial" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+        <p class="kicker"><i></i>My story</p>
+        <h2 id="storyTitle">Let's rewind the log.</h2>
+        <div class="odo" id="odo" aria-hidden="true"></div>
+        <p class="mono story-range" id="storyRange" aria-hidden="true"></p>
+        <div class="story-count" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.4"/><path d="M8 4.4V8l2.4 1.6"/></svg><b id="storyNow">01</b><span>/ <span id="storyAll"></span></span><i><b id="storyBar"></b></i></div>
+      </div>
+      <div class="story-right">
+        <div class="rail" aria-hidden="true"><i id="railFill"></i><b id="railDot"></b></div>
+        <ol id="storyList"></ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <p class="kicker live"><i></i>Open to good conversations</p>
+    <h2>Got a slow system?<br><em>Let's make it fast.</em></h2>
+    <p class="foot-lead">I like messy backend problems: slow queries, failing jobs, manual work that should run by itself. If you are building something serious, write to me.</p>
+    <div class="btns">
+      <a class="btn solid big" href="mailto:khushilagarwal26@gmail.com">Email me <span class="arr"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <a class="btn ghost big" href="https://www.linkedin.com/in/khushilagarwal" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost big" href="https://github.com/KhushilAgarwal" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="foot-cols">
+      <div><h3>Work</h3><ul id="footWork"></ul></div>
+      <div><h3>Navigate</h3><ul><li><a href="#home">Home</a></li><li><a href="#story">My story</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h3>Toolbox</h3><p>Java, C#, Python, SQL<br>Spring Boot, .NET, Hibernate<br>PostgreSQL, PostGIS, MongoDB<br>AWS, Azure, Kubernetes, Docker</p></div>
+    </div>
+    <div class="foot-end"><span>© <span id="year">2026</span> Khushil Agarwal</span><a href="#home">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<section class="room" id="room" hidden aria-labelledby="roomTitle" tabindex="-1"><div id="roomBody"></div></section>
+<a class="back" id="back" href="#work" hidden><svg viewBox="0 0 16 16"><path d="M13 8H3M7 4 3 8l4 4"/></svg>Back to the doors</a>
+
+<section class="cardview" id="cardview" hidden role="dialog" aria-modal="true" aria-label="Khushil's ability card">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <button class="chip-btn close" id="closeCard">✕&nbsp; Close</button>
+  <div class="card3d" id="card3d">
+    <div class="face front">
+      <div class="gilt"></div>
+      <div class="c-name">Khushil Agarwal</div>
+      <div class="c-pic"><img src="assets/khushil-color.webp" width="1120" height="1343" alt="" loading="lazy"></div>
+      <div class="c-role">Backend Engineer</div>
+      <dl class="c-stats">
+        <div><dt>Backend Development</dt><dd><svg viewBox="0 0 100 10" aria-hidden="true"><path d="M5 1l4 4-4 4-4-4zM15 1l4 4-4 4-4-4zM25 1l4 4-4 4-4-4zM35 1l4 4-4 4-4-4zM45 1l4 4-4 4-4-4zM55 1l4 4-4 4-4-4zM65 1l4 4-4 4-4-4zM75 1l4 4-4 4-4-4zM85 1l4 4-4 4-4-4z"/><path class="o" d="M95 1l4 4-4 4-4-4z"/></svg><span>90</span></dd></div>
+        <div><dt>Databases &amp; SQL</dt><dd><svg viewBox="0 0 100 10" aria-hidden="true"><path d="M5 1l4 4-4 4-4-4zM15 1l4 4-4 4-4-4zM25 1l4 4-4 4-4-4zM35 1l4 4-4 4-4-4zM45 1l4 4-4 4-4-4zM55 1l4 4-4 4-4-4zM65 1l4 4-4 4-4-4zM75 1l4 4-4 4-4-4z"/><path class="o" d="M85 1l4 4-4 4-4-4zM95 1l4 4-4 4-4-4z"/></svg><span>85</span></dd></div>
+        <div><dt>Automation</dt><dd><svg viewBox="0 0 100 10" aria-hidden="true"><path d="M5 1l4 4-4 4-4-4zM15 1l4 4-4 4-4-4zM25 1l4 4-4 4-4-4zM35 1l4 4-4 4-4-4zM45 1l4 4-4 4-4-4zM55 1l4 4-4 4-4-4zM65 1l4 4-4 4-4-4zM75 1l4 4-4 4-4-4z"/><path class="o" d="M85 1l4 4-4 4-4-4zM95 1l4 4-4 4-4-4z"/></svg><span>85</span></dd></div>
+        <div><dt>Cloud</dt><dd><svg viewBox="0 0 100 10" aria-hidden="true"><path d="M5 1l4 4-4 4-4-4zM15 1l4 4-4 4-4-4zM25 1l4 4-4 4-4-4zM35 1l4 4-4 4-4-4zM45 1l4 4-4 4-4-4zM55 1l4 4-4 4-4-4zM65 1l4 4-4 4-4-4z"/><path class="o" d="M75 1l4 4-4 4-4-4zM85 1l4 4-4 4-4-4zM95 1l4 4-4 4-4-4z"/></svg><span>75</span></dd></div>
+      </dl>
+      <div class="c-foot"><span>based <b>India</b></span><span>experience <b>2 years</b></span><span>degree <b>B.Tech</b></span></div>
+      <div class="foil"></div>
+    </div>
+    <div class="face backface"><div class="gilt"></div><svg id="cardBack" viewBox="-150 -225 300 450" aria-hidden="true"></svg><div class="foil"></div></div>
+  </div>
+  <p class="card-hint"><span class="mouse">Move to tilt · </span>Drag to spin · Double-<span class="mouse">click</span><span class="touch">tap</span> to flip</p>
+</section>
+
+<button class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle id="topRing" cx="22" cy="22" r="19" pathLength="1"/><path d="M22 28V16M17 21l5-5 5 5"/></svg></button>
+<div class="cursor-pill" id="pill" aria-hidden="true">Click to enter</div>
+
+<noscript><div class="wrap" style="padding:40px 0"><p>This site needs JavaScript for the doors. You can reach me at khushilagarwal26@gmail.com or on <a href="https://www.linkedin.com/in/khushilagarwal">LinkedIn</a>.</p></div></noscript>
+<script src="js/content.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
